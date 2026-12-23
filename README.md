@@ -14,9 +14,9 @@ SvelteKit and TypeScript with a static build. CodeMirror handles editing. Ajv an
 
 ## Mentor walkthrough
 
-Release preview for [GitHub Pages](https://advitiyyaaa.github.io/SchemaLens/) · [Narrated walkthrough](https://advitiyyaaa.github.io/SchemaLens/SchemaLens.mp4) · [Development briefs](PROMPTS.md)
+[Open SchemaLens](https://advitiyyaaa.github.io/SchemaLens/) · [Narrated walkthrough](https://advitiyyaaa.github.io/SchemaLens/SchemaLens.mp4) · [Development prompts](prompts/)
 
-The links target the planned deployment. For local review, follow the [setup instructions](#getting-started).
+For local review, follow the [setup instructions](#getting-started).
 
 1. Click `/profile/age` in the results and type `24`. The issue count drops from three to two.
 2. Open **Generate tests** and switch from Vitest to Jest. The remaining mismatches become reproducible checks. Review fixtures for sensitive data before saving.
@@ -153,7 +153,7 @@ Set `LIVE_OLLAMA=1` to include the optional live generation test with a running 
 
 ## Contributing
 
-Use synthetic examples and keep project changes in this directory. OpenAI Codex assisted with implementation, tests, documentation and the walkthrough. The [development briefs](PROMPTS.md) summarize the requests. The separate incubator submission requires the complete chronological interaction record.
+Use synthetic examples and keep project changes in this directory. OpenAI Codex assisted with implementation, tests, documentation and the walkthrough. The [numbered prompts and responses](prompts/) include edited requests and summarized replies. The separate incubator submission requires the complete chronological interaction record.
 
 ## Maintainers
 

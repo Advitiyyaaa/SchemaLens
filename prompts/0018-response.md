@@ -1,0 +1,1 @@
+The standalone repository and GitHub Pages site are public. The live build passed offline validation and OpenAPI selection. The video matched the local export. Suggested a Discord post requesting feedback on validation, compatibility checks and the role of local AI. No Discord message or incubator PR was submitted.

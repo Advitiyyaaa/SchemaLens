@@ -1,0 +1,1 @@
+build a browser-based prototype that validates a JSON response against a JSON Schema show each mismatch alongside the affected field so a developer can locate and correct the value in the response editor follow the AOSSIE incubator guidelines and explain the main implementation decisions as development progresses

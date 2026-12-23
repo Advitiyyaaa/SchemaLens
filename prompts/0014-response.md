@@ -1,0 +1,1 @@
+Validate now matches its neighboring buttons in both themes. Ollama shows a single model beside the heading and a compact menu when multiple models are available. Verified at 954 by 679 in both themes. All 33 unit tests and 11 browser tests passed, including live generation. Type checking passed. The static build completed with warnings.

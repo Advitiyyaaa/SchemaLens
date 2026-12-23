@@ -1,0 +1,1 @@
+standardize shadow styling across themes by adding a matching white shadow in dark mode to mirror the black shadow in light mode then proceed with Phase 4: integrate automated regression test generation for vitest and jest

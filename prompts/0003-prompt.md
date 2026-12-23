@@ -1,0 +1,1 @@
+integrate Ollama so developers can request an explanation for a validation error, keep validation independent of the model, explain which diagnostic information reaches Ollama and how the interface presents the result

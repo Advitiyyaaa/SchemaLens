@@ -1,0 +1,1 @@
+fix the dropdown menu styling and alignment, then proceed with Phase 3: integrate OpenAPI import and endpoint selection (operation, response status, and media type)

@@ -1,0 +1,1 @@
+keep the Validate control consistent with neighboring actions across both themes, in Ollama, show a single model inline beside the heading and use a compact menu only when multiple models are available, verify with unit tests, browser tests, type checking, and the static build
